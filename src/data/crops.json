@@ -1,0 +1,124 @@
+{
+  "crops": [
+    {
+      "id": "tomato",
+      "names": {
+        "hindi": "टमाटर",
+        "english": "Tomato",
+        "tamil": "தக்காளி",
+        "bengali": "টমেটো",
+        "telugu": "టమాటో",
+        "marathi": "टमाटर",
+        "aliases": ["tamatar", "टमाटर", "ṭamāṭara", "tomato", "टोमेटो"]
+      },
+      "category": "vegetable",
+      "seasonality": {
+        "peak": ["october", "november", "december", "january"],
+        "available": ["september", "october", "november", "december", "january", "february"]
+      },
+      "qualityFactors": [
+        "size",
+        "color",
+        "firmness",
+        "ripeness"
+      ],
+      "unit": "kg"
+    },
+    {
+      "id": "onion",
+      "names": {
+        "hindi": "प्याज",
+        "english": "Onion",
+        "tamil": "வெங்காயம்",
+        "bengali": "পেঁয়াজ",
+        "telugu": "ఉల్లిపాయ",
+        "marathi": "कांदा",
+        "aliases": ["pyaz", "प्याज", "piāja", "onion", "कांदा", "प्याज़"]
+      },
+      "category": "vegetable",
+      "seasonality": {
+        "peak": ["november", "december", "january", "february"],
+        "available": ["october", "november", "december", "january", "february", "march"]
+      },
+      "qualityFactors": [
+        "size",
+        "dryness",
+        "color",
+        "sprouting"
+      ],
+      "unit": "kg"
+    },
+    {
+      "id": "potato",
+      "names": {
+        "hindi": "आलू",
+        "english": "Potato",
+        "tamil": "உருளைக்கிழங்கு",
+        "bengali": "আলু",
+        "telugu": "బంగాళాదుంప",
+        "marathi": "बटाटा",
+        "aliases": ["aloo", "आलू", "ālū"]
+      },
+      "category": "vegetable",
+      "seasonality": {
+        "peak": ["december", "january", "february", "march"],
+        "available": ["november", "december", "january", "february", "march", "april"]
+      },
+      "qualityFactors": [
+        "size",
+        "skin_quality",
+        "sprouting",
+        "damage"
+      ],
+      "unit": "kg"
+    },
+    {
+      "id": "wheat",
+      "names": {
+        "hindi": "गेहूं",
+        "english": "Wheat",
+        "tamil": "கோதுமை",
+        "bengali": "গম",
+        "telugu": "గోధుమ",
+        "marathi": "गहू",
+        "aliases": ["gehun", "गेहूं", "gehūṃ", "kanak"]
+      },
+      "category": "grain",
+      "seasonality": {
+        "peak": ["april", "may", "june"],
+        "available": ["march", "april", "may", "june", "july"]
+      },
+      "qualityFactors": [
+        "moisture_content",
+        "grain_size",
+        "purity",
+        "color"
+      ],
+      "unit": "quintal"
+    },
+    {
+      "id": "rice",
+      "names": {
+        "hindi": "चावल",
+        "english": "Rice",
+        "tamil": "அரிசி",
+        "bengali": "চাল",
+        "telugu": "బియ్యం",
+        "marathi": "तांदूळ",
+        "aliases": ["chawal", "चावल", "cāvala", "dhan"]
+      },
+      "category": "grain",
+      "seasonality": {
+        "peak": ["october", "november", "december"],
+        "available": ["september", "october", "november", "december", "january"]
+      },
+      "qualityFactors": [
+        "grain_length",
+        "moisture_content",
+        "broken_grains",
+        "purity"
+      ],
+      "unit": "quintal"
+    }
+  ]
+}

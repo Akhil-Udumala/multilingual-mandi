@@ -1,0 +1,811 @@
+/* Indian Color Palette for Voice Interface */
+:root {
+  --saffron: #ff9933;
+  --deep-saffron: #e6851a;
+  --green: #138808;
+  --deep-green: #0f6b06;
+  --earth-brown: #8b4513;
+  --warm-beige: #f5f1eb;
+  --cream: #faf8f5;
+  --terracotta: #cd853f;
+  --golden: #daa520;
+  --warm-gray: #6b5b73;
+  --light-gray: #f8f6f3;
+  --border-light: #e8e2d8;
+}
+
+/* Voice Interface with Indian Cultural Design - Full Width */
+.voice-interface {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 20px;
+  border-radius: 0;
+  background: white;
+  box-shadow: none;
+  border: none;
+  border-top: 2px solid var(--border-light);
+  border-bottom: 2px solid var(--border-light);
+  position: relative;
+}
+
+/* Responsive padding for different screen sizes */
+@media (min-width: 768px) {
+  .voice-interface {
+    padding: 30px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface {
+    padding: 40px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .voice-interface {
+    padding: 50px;
+  }
+}
+
+.voice-interface::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--saffron) 0%, var(--green) 50%, var(--saffron) 100%);
+  border-radius: 0;
+}
+
+.voice-interface--unsupported,
+.voice-interface--no-permission {
+  text-align: center;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%);
+  border: 3px solid var(--terracotta);
+  color: var(--earth-brown);
+  border-radius: 20px;
+  position: relative;
+}
+
+.voice-interface--unsupported::before,
+.voice-interface--no-permission::before {
+  content: '🚫';
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.voice-interface__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Responsive layout for larger screens */
+@media (min-width: 1200px) {
+  .voice-interface__controls {
+    gap: 35px;
+  }
+}
+
+/* Language Selector with Indian Touch - Responsive */
+.voice-interface__language-selector {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, var(--warm-beige) 0%, var(--light-gray) 100%);
+  border-radius: 15px;
+  border: 2px solid var(--border-light);
+  position: relative;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__language-selector {
+    gap: 20px;
+    padding: 25px;
+    flex-wrap: nowrap;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__language-selector {
+    justify-content: flex-start;
+    padding: 25px 40px;
+  }
+}
+
+.voice-interface__language-selector::before {
+  content: '🌐';
+  font-size: 1.5rem;
+  margin-right: 10px;
+}
+
+.voice-interface__language-selector label {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--earth-brown);
+  min-width: 120px;
+  font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+.voice-interface__language-selector select {
+  padding: 12px 20px;
+  border: 2px solid var(--saffron);
+  border-radius: 12px;
+  font-size: 14px;
+  background: white;
+  color: var(--earth-brown);
+  font-weight: 500;
+  min-width: 180px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__language-selector select {
+    padding: 15px 25px;
+    font-size: 16px;
+    min-width: 220px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__language-selector select {
+    min-width: 280px;
+  }
+}
+
+/* Mode Selector Styles - Responsive */
+.voice-interface__mode-selector {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, var(--cream) 0%, var(--warm-beige) 100%);
+  border-radius: 15px;
+  border: 2px solid var(--border-light);
+  position: relative;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__mode-selector {
+    gap: 20px;
+    padding: 25px;
+    flex-wrap: nowrap;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__mode-selector {
+    justify-content: flex-start;
+    padding: 25px 40px;
+  }
+}
+
+.voice-interface__mode-selector::before {
+  content: '⚙️';
+  font-size: 1.5rem;
+  margin-right: 10px;
+}
+
+.voice-interface__mode-selector label {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--earth-brown);
+  min-width: 80px;
+  font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+.voice-interface__mode-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.voice-interface__mode-button {
+  padding: 10px 20px;
+  border: 2px solid var(--saffron);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: white;
+  color: var(--earth-brown);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__mode-button {
+    padding: 12px 24px;
+    font-size: 16px;
+    min-width: 140px;
+    gap: 8px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__mode-button {
+    min-width: 160px;
+    padding: 14px 28px;
+  }
+}
+
+.voice-interface__mode-button:hover:not(:disabled) {
+  background: var(--saffron);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 153, 51, 0.3);
+}
+
+.voice-interface__mode-button--active {
+  background: var(--saffron);
+  color: white;
+  border-color: var(--deep-saffron);
+  box-shadow: 0 6px 15px rgba(255, 153, 51, 0.4);
+}
+
+.voice-interface__mode-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.voice-interface__language-selector select {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+.voice-interface__language-selector select:focus {
+  outline: none;
+  border-color: var(--deep-saffron);
+  box-shadow: 0 0 0 4px rgba(255, 153, 51, 0.15);
+  transform: scale(1.02);
+}
+
+/* Main Voice Control Button - Indian Style - Responsive */
+.voice-interface__main-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__main-controls {
+    gap: 25px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__main-controls {
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+  }
+}
+
+.voice-interface__listen-button {
+  padding: 25px 50px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 60px;
+  background: linear-gradient(135deg, var(--saffron) 0%, var(--deep-saffron) 100%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  min-width: 280px;
+  min-height: 80px;
+  box-shadow: 0 10px 30px rgba(255, 153, 51, 0.3);
+  position: relative;
+  overflow: hidden;
+  letter-spacing: 0.5px;
+  border: 3px solid transparent;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__listen-button {
+    padding: 30px 60px;
+    font-size: 1.4rem;
+    min-width: 320px;
+    min-height: 90px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__listen-button {
+    padding: 35px 70px;
+    font-size: 1.5rem;
+    min-width: 380px;
+    min-height: 100px;
+  }
+}
+}
+
+.voice-interface__listen-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.6s;
+}
+
+.voice-interface__listen-button:hover::before {
+  left: 100%;
+}
+
+.voice-interface__listen-button:hover {
+  background: linear-gradient(135deg, var(--deep-saffron) 0%, var(--golden) 100%);
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(255, 153, 51, 0.4);
+  border-color: var(--golden);
+}
+
+.voice-interface__listen-button:disabled {
+  background: linear-gradient(135deg, var(--warm-gray) 0%, #95a5a6 100%);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 0 6px 20px rgba(107, 91, 115, 0.3);
+}
+
+.voice-interface__listen-button--active {
+  background: linear-gradient(135deg, var(--green) 0%, var(--deep-green) 100%);
+  animation: pulse-indian 2s infinite;
+  box-shadow: 0 10px 30px rgba(19, 136, 8, 0.4);
+  border-color: var(--deep-green);
+}
+
+.voice-interface__listen-button--active:hover {
+  background: linear-gradient(135deg, var(--deep-green) 0%, #0a4d03 100%);
+  box-shadow: 0 15px 40px rgba(19, 136, 8, 0.5);
+}
+
+/* Secondary Controls with Indian Design - Responsive */
+.voice-interface__secondary-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__secondary-controls {
+    gap: 15px;
+    margin-top: 25px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__secondary-controls {
+    gap: 20px;
+    justify-content: space-evenly;
+  }
+}
+
+.voice-interface__stop-button,
+.voice-interface__speak-button,
+.voice-interface__greeting-button,
+.voice-interface__reset-button {
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  min-width: 140px;
+}
+
+.voice-interface__stop-button {
+  background: white;
+  color: var(--terracotta);
+  border-color: var(--terracotta);
+}
+
+.voice-interface__stop-button:hover {
+  background: var(--terracotta);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(205, 133, 63, 0.3);
+}
+
+.voice-interface__speak-button {
+  background: white;
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.voice-interface__speak-button:hover {
+  background: var(--green);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(19, 136, 8, 0.3);
+}
+
+.voice-interface__greeting-button {
+  background: white;
+  color: var(--saffron);
+  border-color: var(--saffron);
+}
+
+.voice-interface__greeting-button:hover {
+  background: var(--saffron);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 153, 51, 0.3);
+}
+
+.voice-interface__reset-button {
+  background: white;
+  color: var(--warm-gray);
+  border-color: var(--warm-gray);
+}
+
+.voice-interface__reset-button:hover {
+  background: var(--warm-gray);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(107, 91, 115, 0.3);
+}
+
+.voice-interface__retry-button {
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid var(--saffron);
+  border-radius: 25px;
+  background: var(--saffron);
+  color: white;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.voice-interface__retry-button:hover {
+  background: var(--deep-saffron);
+  border-color: var(--deep-saffron);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 153, 51, 0.4);
+}
+
+/* Status Display with Indian Cultural Elements - Responsive */
+.voice-interface__status {
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--warm-beige) 0%, var(--light-gray) 100%);
+  border: 2px solid var(--border-light);
+  min-height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(139, 69, 19, 0.08);
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .voice-interface__status {
+    margin-top: 35px;
+    padding: 35px;
+    min-height: 90px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__status {
+    padding: 40px;
+  }
+}
+
+.voice-interface__status::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--saffron), var(--green), var(--golden));
+  border-radius: 20px 20px 0 0;
+}
+
+.voice-interface__status-text {
+  margin: 10px 0;
+  font-size: 1.3rem;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.voice-interface__status-text--listening {
+  color: var(--green);
+  font-weight: 700;
+  animation: pulse-indian-text 2s infinite;
+}
+
+.voice-interface__status-text--speaking {
+  color: var(--saffron);
+  font-weight: 700;
+  animation: pulse-indian-text 2s infinite;
+}
+
+.voice-interface__status-text--processing {
+  color: var(--golden);
+  font-weight: 700;
+  animation: pulse-indian-text 2s infinite;
+}
+
+.voice-interface__conversation-state {
+  margin-top: 25px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  border: 2px solid var(--border-light);
+  text-align: left;
+  width: 100%;
+  box-shadow: 0 5px 15px rgba(139, 69, 19, 0.05);
+}
+
+@media (min-width: 768px) {
+  .voice-interface__conversation-state {
+    padding: 25px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .voice-interface__conversation-state {
+    padding: 30px;
+  }
+  
+  /* Grid layout for larger screens */
+  .voice-interface__conversation-state {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .voice-interface__conversation-state p {
+    margin: 5px 0;
+  }
+}
+
+.voice-interface__conversation-state p {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: var(--warm-gray);
+}
+
+.voice-interface__conversation-state strong {
+  color: var(--earth-brown);
+  font-weight: 600;
+}
+
+.voice-interface__results {
+  text-align: left;
+  margin-top: 25px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  border: 2px solid var(--border-light);
+  box-shadow: 0 8px 25px rgba(139, 69, 19, 0.05);
+  position: relative;
+}
+
+.voice-interface__results::before {
+  content: '📊';
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+}
+
+.voice-interface__parsed-query {
+  margin-top: 25px;
+  padding: 25px;
+  background: linear-gradient(135deg, var(--warm-beige) 0%, var(--light-gray) 100%);
+  border-left: 5px solid var(--saffron);
+  border-radius: 12px;
+  position: relative;
+}
+
+.voice-interface__parsed-query::before {
+  content: '🧠';
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.3rem;
+}
+
+.voice-interface__parsed-query p {
+  margin: 0 0 20px 0;
+  font-weight: 600;
+  color: var(--earth-brown);
+  font-size: 1.1rem;
+}
+
+.voice-interface__parsed-query ul {
+  margin: 20px 0 0 0;
+  padding-left: 30px;
+}
+
+.voice-interface__parsed-query li {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: var(--warm-gray);
+  line-height: 1.5;
+}
+
+.voice-interface__parsed-query li strong {
+  color: var(--earth-brown);
+  font-weight: 600;
+}
+
+/* Indian-Inspired Animations */
+@keyframes pulse-indian {
+  0% {
+    box-shadow: 0 10px 30px rgba(19, 136, 8, 0.4);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 15px 40px rgba(19, 136, 8, 0.6);
+    transform: scale(1.02);
+  }
+  100% {
+    box-shadow: 0 10px 30px rgba(19, 136, 8, 0.4);
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse-indian-text {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Mobile Responsiveness with Indian Design */
+@media (max-width: 768px) {
+  .voice-interface {
+    margin: 20px;
+    padding: 30px 25px;
+    border-radius: 15px;
+  }
+  
+  .voice-interface__controls {
+    gap: 30px;
+  }
+  
+  .voice-interface__language-selector {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 25px;
+  }
+  
+  .voice-interface__language-selector label {
+    min-width: auto;
+    text-align: center;
+    font-size: 1.1rem;
+  }
+  
+  .voice-interface__language-selector select {
+    min-width: 100%;
+    max-width: 300px;
+    padding: 12px 20px;
+  }
+  
+  .voice-interface__listen-button {
+    min-width: 100%;
+    max-width: 350px;
+    padding: 25px 45px;
+    font-size: 1.2rem;
+    min-height: 80px;
+  }
+  
+  .voice-interface__secondary-controls {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .voice-interface__secondary-controls button {
+    width: 100%;
+    max-width: 280px;
+    min-width: auto;
+  }
+  
+  .voice-interface__status {
+    padding: 30px 25px;
+    min-height: 80px;
+    margin-top: 30px;
+  }
+  
+  .voice-interface__status-text {
+    font-size: 1.2rem;
+  }
+  
+  .voice-interface__conversation-state,
+  .voice-interface__results {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .voice-interface {
+    margin: 15px;
+    padding: 25px 20px;
+  }
+  
+  .voice-interface__language-selector {
+    padding: 25px 20px;
+  }
+  
+  .voice-interface__language-selector label {
+    font-size: 1rem;
+  }
+  
+  .voice-interface__listen-button {
+    font-size: 1.1rem;
+    padding: 22px 35px;
+    min-height: 75px;
+  }
+  
+  .voice-interface__status-text {
+    font-size: 1.1rem;
+  }
+  
+  .voice-interface__secondary-controls button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+/* Enhanced hover effects for better user experience */
+.voice-interface:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 25px 50px rgba(139, 69, 19, 0.15);
+}
+
+.voice-interface__feature:hover {
+  animation: fadeInScale 0.3s ease-out;
+}
+
+/* Smooth transitions for theme elements */
+.voice-interface * {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}

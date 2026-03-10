@@ -1,0 +1,79 @@
+{
+  "mandis": [
+    {
+      "id": "azadpur",
+      "names": {
+        "hindi": "आज़ादपुर मंडी",
+        "english": "Azadpur Mandi",
+        "tamil": "ஆசாத்பூர் மண்டி",
+        "bengali": "আজাদপুর মান্ডি",
+        "telugu": "ఆజాద్‌పూర్ మండి",
+        "marathi": "आझादपूर मंडी",
+        "aliases": ["azadpur", "आज़ादपुर", "आजादपुर", "delhi mandi", "आज़ादपुर मंडी", "आजादपुर मंडी", "दिल्ली मंडी", "azadpur market"]
+      },
+      "location": {
+        "state": "Delhi",
+        "district": "North Delhi",
+        "coordinates": [77.1734, 28.7041],
+        "timezone": "Asia/Kolkata"
+      },
+      "operatingHours": {
+        "open": "04:00",
+        "close": "14:00",
+        "days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
+      },
+      "majorCrops": ["tomato", "onion", "potato", "wheat", "rice"],
+      "description": "Asia's largest wholesale fruit and vegetable market"
+    },
+    {
+      "id": "vashi",
+      "names": {
+        "hindi": "वाशी मंडी",
+        "english": "Vashi Mandi",
+        "tamil": "வாஷி மண்டி",
+        "bengali": "ভাশি মান্ডি",
+        "telugu": "వాషి మండి",
+        "marathi": "वाशी मंडी",
+        "aliases": ["vashi", "वाशी", "navi mumbai mandi"]
+      },
+      "location": {
+        "state": "Maharashtra",
+        "district": "Thane",
+        "coordinates": [73.0297, 19.0760],
+        "timezone": "Asia/Kolkata"
+      },
+      "operatingHours": {
+        "open": "05:00",
+        "close": "15:00",
+        "days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
+      },
+      "majorCrops": ["tomato", "onion", "potato", "rice"],
+      "description": "Major wholesale market serving Mumbai metropolitan region"
+    },
+    {
+      "id": "koyambedu",
+      "names": {
+        "hindi": "कोयम्बेडु मंडी",
+        "english": "Koyambedu Mandi",
+        "tamil": "கோயம்பேடு மண்டி",
+        "bengali": "কোয়াম্বেদু মান্ডি",
+        "telugu": "కోయంబేడు మండి",
+        "marathi": "कोयंबेडू मंडी",
+        "aliases": ["koyambedu", "कोयम्बेडु", "chennai mandi"]
+      },
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Chennai",
+        "coordinates": [80.1948, 13.0827],
+        "timezone": "Asia/Kolkata"
+      },
+      "operatingHours": {
+        "open": "03:00",
+        "close": "12:00",
+        "days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
+      },
+      "majorCrops": ["tomato", "onion", "potato", "rice"],
+      "description": "South India's largest wholesale market for fruits and vegetables"
+    }
+  ]
+}

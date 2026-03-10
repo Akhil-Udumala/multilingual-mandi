@@ -1,0 +1,491 @@
+{
+  "priceData": {
+    "tomato": {
+      "azadpur": {
+        "currentPrice": {
+          "minimum": 25,
+          "maximum": 35,
+          "modal": 30,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.95
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 28, "maximum": 38, "modal": 33, "volume": 1200 },
+          { "date": "2026-01-21", "minimum": 27, "maximum": 37, "modal": 32, "volume": 1150 },
+          { "date": "2026-01-22", "minimum": 26, "maximum": 36, "modal": 31, "volume": 1300 },
+          { "date": "2026-01-23", "minimum": 25, "maximum": 35, "modal": 30, "volume": 1250 },
+          { "date": "2026-01-24", "minimum": 24, "maximum": 34, "modal": 29, "volume": 1100 },
+          { "date": "2026-01-25", "minimum": 25, "maximum": 35, "modal": 30, "volume": 1200 },
+          { "date": "2026-01-26", "minimum": 25, "maximum": 35, "modal": 30, "volume": 1180 }
+        ],
+        "fairPriceRange": {
+          "minimum": 28,
+          "maximum": 32,
+          "recommended": 30,
+          "factors": ["seasonal_demand", "quality_premium", "transport_cost"]
+        },
+        "trendIndicators": {
+          "direction": "stable",
+          "volatility": "low",
+          "seasonalFactor": 1.0,
+          "demandLevel": "moderate"
+        }
+      },
+      "vashi": {
+        "currentPrice": {
+          "minimum": 28,
+          "maximum": 38,
+          "modal": 33,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.92
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 30, "maximum": 40, "modal": 35, "volume": 800 },
+          { "date": "2026-01-21", "minimum": 29, "maximum": 39, "modal": 34, "volume": 850 },
+          { "date": "2026-01-22", "minimum": 28, "maximum": 38, "modal": 33, "volume": 900 },
+          { "date": "2026-01-23", "minimum": 28, "maximum": 38, "modal": 33, "volume": 820 },
+          { "date": "2026-01-24", "minimum": 27, "maximum": 37, "modal": 32, "volume": 780 },
+          { "date": "2026-01-25", "minimum": 28, "maximum": 38, "modal": 33, "volume": 850 },
+          { "date": "2026-01-26", "minimum": 28, "maximum": 38, "modal": 33, "volume": 830 }
+        ],
+        "fairPriceRange": {
+          "minimum": 30,
+          "maximum": 35,
+          "recommended": 33,
+          "factors": ["metro_premium", "quality_premium", "transport_cost"]
+        },
+        "trendIndicators": {
+          "direction": "stable",
+          "volatility": "low",
+          "seasonalFactor": 1.1,
+          "demandLevel": "high"
+        }
+      },
+      "koyambedu": {
+        "currentPrice": {
+          "minimum": 22,
+          "maximum": 32,
+          "modal": 27,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.90
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 24, "maximum": 34, "modal": 29, "volume": 950 },
+          { "date": "2026-01-21", "minimum": 23, "maximum": 33, "modal": 28, "volume": 920 },
+          { "date": "2026-01-22", "minimum": 22, "maximum": 32, "modal": 27, "volume": 980 },
+          { "date": "2026-01-23", "minimum": 22, "maximum": 32, "modal": 27, "volume": 900 },
+          { "date": "2026-01-24", "minimum": 21, "maximum": 31, "modal": 26, "volume": 850 },
+          { "date": "2026-01-25", "minimum": 22, "maximum": 32, "modal": 27, "volume": 920 },
+          { "date": "2026-01-26", "minimum": 22, "maximum": 32, "modal": 27, "volume": 940 }
+        ],
+        "fairPriceRange": {
+          "minimum": 25,
+          "maximum": 29,
+          "recommended": 27,
+          "factors": ["local_supply", "seasonal_demand", "transport_cost"]
+        },
+        "trendIndicators": {
+          "direction": "stable",
+          "volatility": "low",
+          "seasonalFactor": 0.9,
+          "demandLevel": "moderate"
+        }
+      }
+    },
+    "onion": {
+      "azadpur": {
+        "currentPrice": {
+          "minimum": 18,
+          "maximum": 25,
+          "modal": 22,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.94
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 20, "maximum": 27, "modal": 24, "volume": 2000 },
+          { "date": "2026-01-21", "minimum": 19, "maximum": 26, "modal": 23, "volume": 1950 },
+          { "date": "2026-01-22", "minimum": 18, "maximum": 25, "modal": 22, "volume": 2100 },
+          { "date": "2026-01-23", "minimum": 18, "maximum": 25, "modal": 22, "volume": 2050 },
+          { "date": "2026-01-24", "minimum": 17, "maximum": 24, "modal": 21, "volume": 1900 },
+          { "date": "2026-01-25", "minimum": 18, "maximum": 25, "modal": 22, "volume": 2000 },
+          { "date": "2026-01-26", "minimum": 18, "maximum": 25, "modal": 22, "volume": 2020 }
+        ],
+        "fairPriceRange": {
+          "minimum": 20,
+          "maximum": 24,
+          "recommended": 22,
+          "factors": ["storage_quality", "seasonal_demand", "supply_chain"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "moderate",
+          "seasonalFactor": 1.2,
+          "demandLevel": "high"
+        }
+      },
+      "vashi": {
+        "currentPrice": {
+          "minimum": 20,
+          "maximum": 28,
+          "modal": 24,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.91
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 22, "maximum": 30, "modal": 26, "volume": 1200 },
+          { "date": "2026-01-21", "minimum": 21, "maximum": 29, "modal": 25, "volume": 1150 },
+          { "date": "2026-01-22", "minimum": 20, "maximum": 28, "modal": 24, "volume": 1300 },
+          { "date": "2026-01-23", "minimum": 20, "maximum": 28, "modal": 24, "volume": 1250 },
+          { "date": "2026-01-24", "minimum": 19, "maximum": 27, "modal": 23, "volume": 1100 },
+          { "date": "2026-01-25", "minimum": 20, "maximum": 28, "modal": 24, "volume": 1200 },
+          { "date": "2026-01-26", "minimum": 20, "maximum": 28, "modal": 24, "volume": 1180 }
+        ],
+        "fairPriceRange": {
+          "minimum": 22,
+          "maximum": 26,
+          "recommended": 24,
+          "factors": ["metro_premium", "storage_quality", "transport_cost"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "moderate",
+          "seasonalFactor": 1.1,
+          "demandLevel": "high"
+        }
+      },
+      "koyambedu": {
+        "currentPrice": {
+          "minimum": 16,
+          "maximum": 23,
+          "modal": 20,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.89
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 18, "maximum": 25, "modal": 22, "volume": 1400 },
+          { "date": "2026-01-21", "minimum": 17, "maximum": 24, "modal": 21, "volume": 1350 },
+          { "date": "2026-01-22", "minimum": 16, "maximum": 23, "modal": 20, "volume": 1500 },
+          { "date": "2026-01-23", "minimum": 16, "maximum": 23, "modal": 20, "volume": 1450 },
+          { "date": "2026-01-24", "minimum": 15, "maximum": 22, "modal": 19, "volume": 1300 },
+          { "date": "2026-01-25", "minimum": 16, "maximum": 23, "modal": 20, "volume": 1400 },
+          { "date": "2026-01-26", "minimum": 16, "maximum": 23, "modal": 20, "volume": 1420 }
+        ],
+        "fairPriceRange": {
+          "minimum": 18,
+          "maximum": 22,
+          "recommended": 20,
+          "factors": ["local_supply", "storage_quality", "seasonal_demand"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "moderate",
+          "seasonalFactor": 1.0,
+          "demandLevel": "moderate"
+        }
+      }
+    },
+    "potato": {
+      "azadpur": {
+        "currentPrice": {
+          "minimum": 15,
+          "maximum": 20,
+          "modal": 18,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.96
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 16, "maximum": 21, "modal": 19, "volume": 3000 },
+          { "date": "2026-01-21", "minimum": 15, "maximum": 20, "modal": 18, "volume": 2950 },
+          { "date": "2026-01-22", "minimum": 15, "maximum": 20, "modal": 18, "volume": 3100 },
+          { "date": "2026-01-23", "minimum": 15, "maximum": 20, "modal": 18, "volume": 3050 },
+          { "date": "2026-01-24", "minimum": 14, "maximum": 19, "modal": 17, "volume": 2900 },
+          { "date": "2026-01-25", "minimum": 15, "maximum": 20, "modal": 18, "volume": 3000 },
+          { "date": "2026-01-26", "minimum": 15, "maximum": 20, "modal": 18, "volume": 3020 }
+        ],
+        "fairPriceRange": {
+          "minimum": 16,
+          "maximum": 19,
+          "recommended": 18,
+          "factors": ["harvest_season", "storage_quality", "demand_stability"]
+        },
+        "trendIndicators": {
+          "direction": "stable",
+          "volatility": "low",
+          "seasonalFactor": 0.8,
+          "demandLevel": "stable"
+        }
+      },
+      "vashi": {
+        "currentPrice": {
+          "minimum": 17,
+          "maximum": 23,
+          "modal": 20,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.93
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 18, "maximum": 24, "modal": 21, "volume": 1800 },
+          { "date": "2026-01-21", "minimum": 17, "maximum": 23, "modal": 20, "volume": 1750 },
+          { "date": "2026-01-22", "minimum": 17, "maximum": 23, "modal": 20, "volume": 1900 },
+          { "date": "2026-01-23", "minimum": 17, "maximum": 23, "modal": 20, "volume": 1850 },
+          { "date": "2026-01-24", "minimum": 16, "maximum": 22, "modal": 19, "volume": 1700 },
+          { "date": "2026-01-25", "minimum": 17, "maximum": 23, "modal": 20, "volume": 1800 },
+          { "date": "2026-01-26", "minimum": 17, "maximum": 23, "modal": 20, "volume": 1820 }
+        ],
+        "fairPriceRange": {
+          "minimum": 18,
+          "maximum": 21,
+          "recommended": 20,
+          "factors": ["metro_premium", "storage_quality", "transport_cost"]
+        },
+        "trendIndicators": {
+          "direction": "stable",
+          "volatility": "low",
+          "seasonalFactor": 0.9,
+          "demandLevel": "stable"
+        }
+      },
+      "koyambedu": {
+        "currentPrice": {
+          "minimum": 14,
+          "maximum": 19,
+          "modal": 17,
+          "unit": "kg",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.91
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 15, "maximum": 20, "modal": 18, "volume": 2200 },
+          { "date": "2026-01-21", "minimum": 14, "maximum": 19, "modal": 17, "volume": 2150 },
+          { "date": "2026-01-22", "minimum": 14, "maximum": 19, "modal": 17, "volume": 2300 },
+          { "date": "2026-01-23", "minimum": 14, "maximum": 19, "modal": 17, "volume": 2250 },
+          { "date": "2026-01-24", "minimum": 13, "maximum": 18, "modal": 16, "volume": 2100 },
+          { "date": "2026-01-25", "minimum": 14, "maximum": 19, "modal": 17, "volume": 2200 },
+          { "date": "2026-01-26", "minimum": 14, "maximum": 19, "modal": 17, "volume": 2220 }
+        ],
+        "fairPriceRange": {
+          "minimum": 15,
+          "maximum": 18,
+          "recommended": 17,
+          "factors": ["local_supply", "harvest_season", "demand_stability"]
+        },
+        "trendIndicators": {
+          "direction": "stable",
+          "volatility": "low",
+          "seasonalFactor": 0.8,
+          "demandLevel": "stable"
+        }
+      }
+    },
+    "wheat": {
+      "azadpur": {
+        "currentPrice": {
+          "minimum": 2200,
+          "maximum": 2400,
+          "modal": 2300,
+          "unit": "quintal",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.97
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 2250, "maximum": 2450, "modal": 2350, "volume": 500 },
+          { "date": "2026-01-21", "minimum": 2230, "maximum": 2430, "modal": 2330, "volume": 480 },
+          { "date": "2026-01-22", "minimum": 2220, "maximum": 2420, "modal": 2320, "volume": 520 },
+          { "date": "2026-01-23", "minimum": 2210, "maximum": 2410, "modal": 2310, "volume": 510 },
+          { "date": "2026-01-24", "minimum": 2200, "maximum": 2400, "modal": 2300, "volume": 490 },
+          { "date": "2026-01-25", "minimum": 2200, "maximum": 2400, "modal": 2300, "volume": 500 },
+          { "date": "2026-01-26", "minimum": 2200, "maximum": 2400, "modal": 2300, "volume": 505 }
+        ],
+        "fairPriceRange": {
+          "minimum": 2250,
+          "maximum": 2350,
+          "recommended": 2300,
+          "factors": ["government_msp", "quality_grade", "moisture_content"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "low",
+          "seasonalFactor": 0.7,
+          "demandLevel": "stable"
+        }
+      },
+      "vashi": {
+        "currentPrice": {
+          "minimum": 2250,
+          "maximum": 2450,
+          "modal": 2350,
+          "unit": "quintal",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.94
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 2300, "maximum": 2500, "modal": 2400, "volume": 300 },
+          { "date": "2026-01-21", "minimum": 2280, "maximum": 2480, "modal": 2380, "volume": 290 },
+          { "date": "2026-01-22", "minimum": 2270, "maximum": 2470, "modal": 2370, "volume": 310 },
+          { "date": "2026-01-23", "minimum": 2260, "maximum": 2460, "modal": 2360, "volume": 305 },
+          { "date": "2026-01-24", "minimum": 2250, "maximum": 2450, "modal": 2350, "volume": 295 },
+          { "date": "2026-01-25", "minimum": 2250, "maximum": 2450, "modal": 2350, "volume": 300 },
+          { "date": "2026-01-26", "minimum": 2250, "maximum": 2450, "modal": 2350, "volume": 302 }
+        ],
+        "fairPriceRange": {
+          "minimum": 2300,
+          "maximum": 2400,
+          "recommended": 2350,
+          "factors": ["metro_premium", "quality_grade", "transport_cost"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "low",
+          "seasonalFactor": 0.8,
+          "demandLevel": "stable"
+        }
+      }
+    },
+    "rice": {
+      "azadpur": {
+        "currentPrice": {
+          "minimum": 3200,
+          "maximum": 3600,
+          "modal": 3400,
+          "unit": "quintal",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.95
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 3250, "maximum": 3650, "modal": 3450, "volume": 400 },
+          { "date": "2026-01-21", "minimum": 3230, "maximum": 3630, "modal": 3430, "volume": 390 },
+          { "date": "2026-01-22", "minimum": 3220, "maximum": 3620, "modal": 3420, "volume": 410 },
+          { "date": "2026-01-23", "minimum": 3210, "maximum": 3610, "modal": 3410, "volume": 405 },
+          { "date": "2026-01-24", "minimum": 3200, "maximum": 3600, "modal": 3400, "volume": 395 },
+          { "date": "2026-01-25", "minimum": 3200, "maximum": 3600, "modal": 3400, "volume": 400 },
+          { "date": "2026-01-26", "minimum": 3200, "maximum": 3600, "modal": 3400, "volume": 402 }
+        ],
+        "fairPriceRange": {
+          "minimum": 3300,
+          "maximum": 3500,
+          "recommended": 3400,
+          "factors": ["government_msp", "grain_quality", "storage_premium"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "low",
+          "seasonalFactor": 1.1,
+          "demandLevel": "stable"
+        }
+      },
+      "vashi": {
+        "currentPrice": {
+          "minimum": 3300,
+          "maximum": 3700,
+          "modal": 3500,
+          "unit": "quintal",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.92
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 3350, "maximum": 3750, "modal": 3550, "volume": 250 },
+          { "date": "2026-01-21", "minimum": 3330, "maximum": 3730, "modal": 3530, "volume": 240 },
+          { "date": "2026-01-22", "minimum": 3320, "maximum": 3720, "modal": 3520, "volume": 260 },
+          { "date": "2026-01-23", "minimum": 3310, "maximum": 3710, "modal": 3510, "volume": 255 },
+          { "date": "2026-01-24", "minimum": 3300, "maximum": 3700, "modal": 3500, "volume": 245 },
+          { "date": "2026-01-25", "minimum": 3300, "maximum": 3700, "modal": 3500, "volume": 250 },
+          { "date": "2026-01-26", "minimum": 3300, "maximum": 3700, "modal": 3500, "volume": 252 }
+        ],
+        "fairPriceRange": {
+          "minimum": 3400,
+          "maximum": 3600,
+          "recommended": 3500,
+          "factors": ["metro_premium", "grain_quality", "transport_cost"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "low",
+          "seasonalFactor": 1.2,
+          "demandLevel": "stable"
+        }
+      },
+      "koyambedu": {
+        "currentPrice": {
+          "minimum": 3100,
+          "maximum": 3500,
+          "modal": 3300,
+          "unit": "quintal",
+          "currency": "INR",
+          "lastUpdated": "2026-01-26T06:00:00.000Z",
+          "source": "market_survey",
+          "reliability": 0.90
+        },
+        "weeklyTrend": [
+          { "date": "2026-01-20", "minimum": 3150, "maximum": 3550, "modal": 3350, "volume": 350 },
+          { "date": "2026-01-21", "minimum": 3130, "maximum": 3530, "modal": 3330, "volume": 340 },
+          { "date": "2026-01-22", "minimum": 3120, "maximum": 3520, "modal": 3320, "volume": 360 },
+          { "date": "2026-01-23", "minimum": 3110, "maximum": 3510, "modal": 3310, "volume": 355 },
+          { "date": "2026-01-24", "minimum": 3100, "maximum": 3500, "modal": 3300, "volume": 345 },
+          { "date": "2026-01-25", "minimum": 3100, "maximum": 3500, "modal": 3300, "volume": 350 },
+          { "date": "2026-01-26", "minimum": 3100, "maximum": 3500, "modal": 3300, "volume": 352 }
+        ],
+        "fairPriceRange": {
+          "minimum": 3200,
+          "maximum": 3400,
+          "recommended": 3300,
+          "factors": ["local_supply", "grain_quality", "seasonal_demand"]
+        },
+        "trendIndicators": {
+          "direction": "declining",
+          "volatility": "low",
+          "seasonalFactor": 1.0,
+          "demandLevel": "stable"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "lastUpdated": "2026-01-26T06:00:00.000Z",
+    "dataSource": "market_survey",
+    "updateFrequency": "daily",
+    "coverage": {
+      "crops": 5,
+      "mandis": 3,
+      "totalCombinations": 13
+    },
+    "reliability": {
+      "average": 0.93,
+      "minimum": 0.89,
+      "maximum": 0.97
+    }
+  }
+}

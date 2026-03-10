@@ -1,0 +1,22 @@
+{
+  "name": "Multilingual Mandi",
+  "short_name": "Mandi",
+  "description": "Voice-first AI price discovery platform for Indian agricultural markets",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "hi",
+  "scope": "/",
+  "prefer_related_applications": false
+}
