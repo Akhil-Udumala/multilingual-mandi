@@ -16,10 +16,10 @@ The platform helps make local markets more **transparent, inclusive, and efficie
 ## 📸 Screenshots
 
 ### Home Interface
-![Home Interface](docs/screenshots/home.png)
+![Home Interface](docs/screenshots/Home.png)
 
 ### Features
-![Features](docs/screenshots/features.png)
+![Features](docs/screenshots/Features.png)
 
 ### Voice Input
 ![Voice Input](docs/screenshots/voiceinput.png)
