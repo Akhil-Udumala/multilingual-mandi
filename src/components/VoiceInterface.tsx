@@ -20,6 +20,7 @@ export interface VoiceInterfaceRef {
   handlePriceResponse: (priceData: PriceData) => Promise<void>;
   handleNegotiationResponse: (advice: NegotiationAdvice) => Promise<void>;
   resetConversation: () => void;
+  playWelcome: () => Promise<void>;
 }
 
 export const VoiceInterface = forwardRef<VoiceInterfaceRef, VoiceInterfaceProps>(({ 
@@ -41,36 +42,32 @@ export const VoiceInterface = forwardRef<VoiceInterfaceRef, VoiceInterfaceProps>
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
   const [conversationState, setConversationState] = useState(conversationFlow.getCurrentState());
-  const [showSplash, setShowSplash] = useState(true);
 
   // Expose functions to parent component
   useImperativeHandle(ref, () => ({
     handlePriceResponse,
     handleNegotiationResponse,
-    resetConversation: handleResetConversation
+    resetConversation: handleResetConversation,
+    playWelcome: async () => {
+      try {
+        setIsSpeaking(true);
+        await voiceService.speakConversationalResponse(
+          'Welcome message for new user',
+          currentLanguage,
+          { previousConversation: ['First time user, provide welcome and instructions'] }
+        );
+      } catch (error) {
+        console.error('Failed to play welcome message:', error);
+      } finally {
+        setIsSpeaking(false);
+      }
+    }
   }));
 
   useEffect(() => {
     // Check browser support on mount
     setIsSupported(VoiceService.isSupported());
   }, []);
-
-  const handleSplashDismiss = async () => {
-    setShowSplash(false);
-    // Now inside a user gesture — speech synthesis is allowed
-    try {
-      setIsSpeaking(true);
-      await voiceService.speakConversationalResponse(
-        'Welcome message for new user',
-        currentLanguage,
-        { previousConversation: ['First time user, provide welcome and instructions'] }
-      );
-    } catch (error) {
-      console.error('Failed to play welcome message:', error);
-    } finally {
-      setIsSpeaking(false);
-    }
-  };
 
   useEffect(() => {
     // Update conversation flow language when language changes
@@ -389,18 +386,6 @@ export const VoiceInterface = forwardRef<VoiceInterfaceRef, VoiceInterfaceProps>
 
   return (
     <div className="voice-interface">
-      {showSplash && (
-        <div className="voice-interface__splash" onClick={handleSplashDismiss}>
-          <div className="voice-interface__splash-content">
-            <div className="voice-interface__splash-icon">🌾</div>
-            <h2 className="voice-interface__splash-title">Multilingual Mandi</h2>
-            <p className="voice-interface__splash-subtitle">किसानों और व्यापारियों के लिए</p>
-            <button className="voice-interface__splash-button">
-              👋 Tap to Start
-            </button>
-          </div>
-        </div>
-      )}
       <div className="voice-interface__controls">
         <div className="voice-interface__language-selector">
           <label htmlFor="language-select">Language:</label>

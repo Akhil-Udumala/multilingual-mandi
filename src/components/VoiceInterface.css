@@ -29,65 +29,6 @@
   position: relative;
 }
 
-/* Splash / welcome overlay */
-.voice-interface__splash {
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  background: linear-gradient(160deg, #fff8f0 0%, #fff3e0 60%, #fce4c0 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
-
-.voice-interface__splash-content {
-  text-align: center;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1rem;
-}
-
-.voice-interface__splash-icon {
-  font-size: 4rem;
-  line-height: 1;
-}
-
-.voice-interface__splash-title {
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--earth-brown);
-  margin: 0;
-}
-
-.voice-interface__splash-subtitle {
-  font-size: 1.1rem;
-  color: var(--warm-gray);
-  margin: 0;
-}
-
-.voice-interface__splash-button {
-  margin-top: 0.5rem;
-  padding: 0.9rem 2.5rem;
-  font-size: 1.1rem;
-  font-weight: 600;
-  border: none;
-  border-radius: 50px;
-  background: var(--saffron);
-  color: white;
-  cursor: pointer;
-  box-shadow: 0 4px 16px rgba(255, 153, 51, 0.4);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-  pointer-events: none; /* click handled by parent overlay */
-}
-
-.voice-interface__splash:hover .voice-interface__splash-button {
-  transform: scale(1.04);
-  box-shadow: 0 6px 20px rgba(255, 153, 51, 0.5);
-}
-
 /* Responsive padding for different screen sizes */
 @media (min-width: 768px) {
   .voice-interface {

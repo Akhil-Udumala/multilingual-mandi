@@ -10,6 +10,7 @@ import './App.css'
 import './components/VoiceInterface.css'
 
 function App() {
+  const [showSplash, setShowSplash] = useState(true)
   const [parsedQuery, setParsedQuery] = useState<ParsedQuery | null>(null)
   const [error, setError] = useState<string>('')
   const [priceData, setPriceData] = useState<PriceData | null>(null)
@@ -96,6 +97,27 @@ function App() {
     setMarketData(null)
     setNegotiationAdvice(null)
     setError('')
+  }
+
+  const handleSplashDismiss = async () => {
+    setShowSplash(false)
+    // playWelcome runs inside a user-gesture callback — speech synthesis is allowed
+    if (voiceInterfaceRef.current) {
+      await voiceInterfaceRef.current.playWelcome()
+    }
+  }
+
+  if (showSplash) {
+    return (
+      <div className="app-splash" onClick={handleSplashDismiss}>
+        <div className="app-splash__content">
+          <div className="app-splash__icon">🌾</div>
+          <h2 className="app-splash__title">Multilingual Mandi</h2>
+          <p className="app-splash__subtitle">किसानों और व्यापारियों के लिए</p>
+          <button className="app-splash__button">👋 Tap to Start</button>
+        </div>
+      </div>
+    )
   }
 
   return (

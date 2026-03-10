@@ -44,6 +44,54 @@ body {
   background: linear-gradient(135deg, var(--cream) 0%, var(--warm-beige) 100%);
 }
 
+/* Splash Screen */
+.app-splash {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, #fff8f0 0%, #fce4c0 100%);
+  cursor: pointer;
+  z-index: 100;
+}
+
+.app-splash__content {
+  text-align: center;
+  padding: 2rem;
+}
+
+.app-splash__icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.app-splash__title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e6851a;
+  margin-bottom: 0.5rem;
+}
+
+.app-splash__subtitle {
+  font-size: 1.1rem;
+  color: #6b5a45;
+  margin-bottom: 2rem;
+}
+
+.app-splash__button {
+  background: linear-gradient(135deg, #ff9933, #e6851a);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 0.9rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  pointer-events: none;
+  box-shadow: 0 4px 15px rgba(255, 153, 51, 0.4);
+}
+
 /* Header with Indian Cultural Elements */
 .app-header {
   background: linear-gradient(135deg, var(--saffron) 0%, var(--deep-saffron) 100%);
