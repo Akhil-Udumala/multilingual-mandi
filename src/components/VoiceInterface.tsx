@@ -41,7 +41,7 @@ export const VoiceInterface = forwardRef<VoiceInterfaceRef, VoiceInterfaceProps>
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
   const [conversationState, setConversationState] = useState(conversationFlow.getCurrentState());
-  const [hasPlayedWelcome, setHasPlayedWelcome] = useState(false);
+  const [showSplash, setShowSplash] = useState(true);
 
   // Expose functions to parent component
   useImperativeHandle(ref, () => ({
@@ -53,31 +53,24 @@ export const VoiceInterface = forwardRef<VoiceInterfaceRef, VoiceInterfaceProps>
   useEffect(() => {
     // Check browser support on mount
     setIsSupported(VoiceService.isSupported());
-    
-    // Play welcome message once on first load (but only if not already speaking)
-    if (!hasPlayedWelcome && !isSpeaking) {
-      const timer = setTimeout(async () => {
-        try {
-          setIsSpeaking(true);
-          // Use AI to generate natural welcome message instead of templates
-          await voiceService.speakConversationalResponse(
-            'Welcome message for new user',
-            currentLanguage,
-            {
-              previousConversation: ['First time user, provide welcome and instructions']
-            }
-          );
-          setHasPlayedWelcome(true);
-        } catch (error) {
-          console.error('Failed to play welcome message:', error);
-        } finally {
-          setIsSpeaking(false);
-        }
-      }, 1000); // Reduced delay for faster startup
-      
-      return () => clearTimeout(timer);
+  }, []);
+
+  const handleSplashDismiss = async () => {
+    setShowSplash(false);
+    // Now inside a user gesture — speech synthesis is allowed
+    try {
+      setIsSpeaking(true);
+      await voiceService.speakConversationalResponse(
+        'Welcome message for new user',
+        currentLanguage,
+        { previousConversation: ['First time user, provide welcome and instructions'] }
+      );
+    } catch (error) {
+      console.error('Failed to play welcome message:', error);
+    } finally {
+      setIsSpeaking(false);
     }
-  }, [hasPlayedWelcome, isSpeaking, currentLanguage, voiceService]);
+  };
 
   useEffect(() => {
     // Update conversation flow language when language changes
@@ -396,6 +389,18 @@ export const VoiceInterface = forwardRef<VoiceInterfaceRef, VoiceInterfaceProps>
 
   return (
     <div className="voice-interface">
+      {showSplash && (
+        <div className="voice-interface__splash" onClick={handleSplashDismiss}>
+          <div className="voice-interface__splash-content">
+            <div className="voice-interface__splash-icon">🌾</div>
+            <h2 className="voice-interface__splash-title">Multilingual Mandi</h2>
+            <p className="voice-interface__splash-subtitle">किसानों और व्यापारियों के लिए</p>
+            <button className="voice-interface__splash-button">
+              👋 Tap to Start
+            </button>
+          </div>
+        </div>
+      )}
       <div className="voice-interface__controls">
         <div className="voice-interface__language-selector">
           <label htmlFor="language-select">Language:</label>

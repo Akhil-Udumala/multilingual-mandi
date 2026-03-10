@@ -147,8 +147,8 @@ export class PriceDiscoveryService {
     
     // Find all mandis that have data for this crop
     const mandisForCrop = availableCombinations
-      .filter(combo => combo.crop === cropId)
-      .map(combo => combo.mandi);
+      .filter((combo: { crop: string; mandi: string }) => combo.crop === cropId)
+      .map((combo: { crop: string; mandi: string }) => combo.mandi);
     
     if (mandisForCrop.length === 0) {
       return null;
@@ -206,13 +206,13 @@ export class PriceDiscoveryService {
    * Get quality multiplier for price adjustments
    */
   private static getQualityMultiplier(quality: Quality): number {
-    const multipliers = {
+    const multipliers: Record<Quality, number> = {
       'poor': 0.8,
       'average': 1.0,
       'good': 1.15,
       'premium': 1.3
     };
-    return multipliers[quality] || 1.0;
+    return multipliers[quality] ?? 1.0;
   }
 
   /**

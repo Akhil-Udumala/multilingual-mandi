@@ -1,73 +1,185 @@
-# React + TypeScript + Vite
+# Multilingual Mandi 🌾
+\
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A web platform designed to empower local vendors by providing **AI-driven price discovery and negotiation insights** in multiple languages.
+The platform helps make local markets more **transparent, inclusive, and efficient** by enabling vendors to easily access market prices using voice interaction.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+👉 **View the Application**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📸 Screenshots
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Home Interface
+![Home Interface](docs/screenshots/home.png)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Features
+![Features](docs/screenshots/features.png)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Voice Input
+![Voice Input](docs/screenshots/voiceinput.png)
+
+---
+
+## ✨ Features
+
+* 🎤 **Voice-First Interaction**
+  Vendors can speak their queries instead of typing.
+
+* 🌐 **Multilingual Support**
+  Supports Hindi and regional languages for accessibility.
+
+* 💰 **AI-Powered Price Discovery**
+  Quickly retrieves relevant market prices.
+
+* 🤝 **Negotiation Assistance**
+  Suggests fair pricing during buyer negotiations.
+
+* 📱 **Mobile-Friendly Design**
+  Optimized for smartphones commonly used by vendors.
+
+* ⚡ **Fast & Lightweight**
+  Built with modern tools for performance and scalability.
+
+---
+
+## 🏗️ Architecture
+
+```text
+┌─────────────────┐     ┌──────────────────┐     ┌─────────────────┐
+│   Vendor Speaks │────▶│  Web Speech API  │────▶│  Gemini 2.5 AI  │
+│   (Hindi/Local) │     │  (Voice-to-Text) │     │  (Intent Parse) │
+└─────────────────┘     └──────────────────┘     └────────┬────────┘
+                                                          │
+┌─────────────────┐     ┌──────────────────┐              │
+│  Voice Response │◀───│  Price Engine    │◀─────────────┘
+│  (Text-to-Speech)│    │  (Market Data)   │
+└─────────────────┘     └──────────────────┘
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Architecture Flow
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. **Vendor speaks** a query in Hindi or a regional language.
+2. **Web Speech API** converts speech into text.
+3. **Gemini AI** processes the query to extract intent (crop, market, negotiation).
+4. **Price Engine** retrieves relevant market price data.
+5. The system generates a response.
+6. **Text-to-Speech** converts the response back into voice for the vendor.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React
+* TypeScript
+* Vite
+
+### AI & Voice Processing
+
+* Web Speech API
+* Gemini AI
+
+### Development Tools
+
+* ESLint
+* Node.js
+* npm
+
+---
+
+## 📂 Project Structure
+
 ```
+multilingual-mandi
+│
+├── docs/                  # Documentation and screenshots
+│   └── screenshots/
+│
+├── public/                # Static assets
+├── src/                   # Application source code
+│
+├── index.html             # Main HTML entry point
+├── package.json           # Dependencies and scripts
+├── package-lock.json
+├── vite.config.ts         # Vite configuration
+├── tsconfig.json          # TypeScript configuration
+├── tsconfig.app.json
+├── tsconfig.node.json
+├── eslint.config.js       # Linting rules
+├── .gitignore
+└── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### Clone the repository
+
+```
+git clone https://github.com/your-username/multilingual-mandi.git
+cd multilingual-mandi
+```
+
+### Install dependencies
+
+```
+npm install
+```
+
+### Run development server
+
+```
+npm run dev
+```
+
+Application runs at:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🏗️ Build for Production
+
+```
+npm run build
+```
+
+Preview the production build:
+
+```
+npm run preview
+```
+
+---
+
+## 🌍 Future Improvements
+
+* Integration with **real-time mandi price APIs**
+* Support for **more regional languages**
+* **Offline functionality** for low-connectivity areas
+* Advanced **AI negotiation recommendations**
+* Integration with **government agricultural datasets**
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome.
+Feel free to open issues or submit pull requests to improve the project.
+
+---
+---
+
+## 👨‍💻 Author
+
+Developed to explore **AI-powered digital solutions for local marketplaces** and improve accessibility for small vendors.
