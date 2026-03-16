@@ -9,6 +9,7 @@ The platform helps make local markets more **transparent, inclusive, and efficie
 
 👉 **View the Application**
 
+https://multilingual-mandi-xi.vercel.app/
 
 ---
 
