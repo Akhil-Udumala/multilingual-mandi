@@ -1,5 +1,4 @@
 # Multilingual Mandi 🌾
-\
 
 A web platform designed to empower local vendors by providing **AI-driven price discovery and negotiation insights** in multiple languages.
 The platform helps make local markets more **transparent, inclusive, and efficient** by enabling vendors to easily access market prices using voice interaction.
